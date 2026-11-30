@@ -1,0 +1,4 @@
+for depart(box) from table:
+  require empty(box) from clamp within 2..5;
+for seal(box) from audit:
+  require scan(box) from table before 3;

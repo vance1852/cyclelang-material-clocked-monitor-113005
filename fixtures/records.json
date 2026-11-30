@@ -1,0 +1,51 @@
+{
+  "targets": {
+    "edge": {
+      "pending": 2,
+      "canRevise": false
+    },
+    "desk": {
+      "pending": 4,
+      "canRevise": true
+    }
+  },
+  "budget": {
+    "warnBy": 9
+  },
+  "events": [
+    {
+      "device": "table",
+      "kind": "depart",
+      "box": "a",
+      "at": 2
+    },
+    {
+      "device": "table",
+      "kind": "depart",
+      "box": "b",
+      "at": 3
+    },
+    {
+      "device": "table",
+      "kind": "watermark",
+      "t": 9
+    },
+    {
+      "device": "clamp",
+      "kind": "watermark",
+      "t": 4
+    },
+    {
+      "device": "clamp",
+      "kind": "empty",
+      "box": "a",
+      "at": 6,
+      "received": 8
+    },
+    {
+      "device": "clamp",
+      "kind": "watermark",
+      "t": 9
+    }
+  ]
+}
